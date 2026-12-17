@@ -7,7 +7,18 @@ authors = [
     { name = "Hazem Gamal", email = "hazem.ml.eng@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "docling>=2.159.1",
+    "docling-parse>=7.29.1",
+    "docling-slim[format-pdf-docling]>=2.159.1",
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-docling[local]>=3.0.0",
+    "langchain-text-splitters>=1.2.0",
+    "pandas>=3.1.2",
+    "tiktoken>=0.14.0",
+    "tqdm>=4.70.2",
+]
 
 [project.scripts]
 rag = "rag:main"
